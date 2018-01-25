@@ -1,0 +1,1 @@
+![archtecture](https://github.com/dubekar/stream-checker/blob/master/docs/architecture.png)
